@@ -39,6 +39,14 @@ Project HASviolet, brought to you by HVDN, the letter Q and numbers 8, 4 and 5.
 * Button 2: Connected to GPIO 6 (pin 31) on the Pi
 * Button 3: Connected to GPIO 12 (pin 32/PWM0)on the Pi
 
+### Antenna
+
+Details about the HASviolet V1 antenna are shared via:
+* Technical Manual
+* Assembly Manual
+
+Backup copies can also be found at hvdn.org/violet
+
 ## Software
 
 ### Configuration Files
