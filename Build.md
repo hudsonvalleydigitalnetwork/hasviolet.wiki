@@ -42,8 +42,8 @@ Project HASviolet, brought to you by HVDN, the letter Q and numbers 8, 4 and 5.
 ### Antenna
 
 Details about the HASviolet V1 antenna are shared via:
-* Technical Manual
-* Assembly Manual
+* [Technical Manual](https://github.com/hudsonvalleydigitalnetwork/hasviolet/blob/master/antenna/HASviolet%20Antenna%20Technical%20Manual%20v05.pdf)
+* [Assembly Manual](https://github.com/hudsonvalleydigitalnetwork/hasviolet/blob/master/antenna/HASviolet%20Antenna%20Assembly%20Manual%20v05.pdf)
 
 Backup copies can also be found at hvdn.org/violet
 
