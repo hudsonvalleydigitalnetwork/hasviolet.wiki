@@ -6,7 +6,9 @@
 
 `
 git clone https://raw.githubusercontent.com/hudsonvalleydigitalnetwork/hasviolet
+
 cd hasviolet
+
 ./HASviolet install
 `
 
