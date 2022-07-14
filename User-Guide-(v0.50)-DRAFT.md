@@ -54,4 +54,22 @@ Select menu item:
 
 # Quick Start
 
+All commands are run from the `hasviolet` directory and need to be prefaced with `./`
+Basic functions are supported by the `./HASviolet` script with arguments supplied
+
+```
+./HASviolet RX             - Receive
+./HASviolet TX <DEST> <MESSAGE>
+                           Where <DEST> is some nodename  (ie NE2Z-15)
+                           Where <MESSAGE> is your message within double qoutes  (ie "Hey now")
+./HASviolet BEACON <DEST> <MESSAGE>
+                           Where <DEST> is some nodename  (ie NE2Z-15)
+                           Where <MESSAGE> is your message within double qoutes  (ie "Hey now")
+                           Beacons <MESSAGE> for eternity every 5 seconds
+
+./HASviolet BEACON         Send canned beacon message/destination as set via HASviolet config for eternity every 5 seconds
+
+./HASviolet CHAT           Start interactive chat program
+```
+
 # Web UI (Experimental)
