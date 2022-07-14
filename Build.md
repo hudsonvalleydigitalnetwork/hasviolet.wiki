@@ -59,3 +59,32 @@ All code in this are dependencies for executable apps.
 * hasVIOLET.key - Generated SSL Key on install
 * hasVIOLET.pwf - Password file for websox server. Use HASviolet_account.py to create your own ID/pwd
 * hvdn-logo.xbm - Banner image displayed on 128x32 OLED during startup. Substitute your own if you wish!
+
+## Modem Notes
+
+A confusing subject but hope the following tranlsates well;
+```
+rf95.setFrequency(911);
+  rf95.setSpreadingFactor(7);
+  rf95.setSignalBandwidth(125E3);
+  rf95.setCodingRate4(5);
+  rf95.setTxPower(20,false);
+/*
+  //Different Combination for distance and speed examples: 
+  Example 1: Bw = 125 kHz, Cr = 4/5, Sf = 128chips/symbol, CRC on. Default medium range = Bw125Cr45Sf128
+    rf95.setSignalBandwidth(125000);
+    rf95.setCodingRate4(5);
+    rf95.setSpreadingFactor(7);
+  Example 2: Bw = 500 kHz, Cr = 4/5, Sf = 128chips/symbol, CRC on. Fast+short range = Bw500Cr45Sf128?
+    rf95.setSignalBandwidth(500000);
+    rf95.setCodingRate4(5);
+    rf95.setSpreadingFactor(7);
+  Example 3: Bw = 31.25 kHz, Cr = 4/8, Sf = 512chips/symbol, CRC on. Slow+long range = Bw500Cr48Sf128?
+    rf95.setSignalBandwidth(31250);
+    rf95.setCodingRate4(8);
+    rf95.setSpreadingFactor(9);
+  Example 4: Bw = 125 kHz, Cr = 4/8, Sf = 4096chips/symbol, CRC on. Slow+long range = Bw125Cr48Sf512?
+    rf95.setSignalBandwidth(125000);
+    rf95.setCodingRate4(8);
+    rf95.setSpreadingFactor(12); 
+```
