@@ -110,9 +110,9 @@ The framework uses SSLv3/TLS only. A untrusted self-signed certificate and serve
 
 ## Front-end
 
-While initial login screen directed to `HASviolet_LOGIN.html` uses minimal glitz with `HASviolet_LOGIN.css`once logged into `HASviolet_INDEX.html`the corresponding `HASviolet_INDEX.css` makes the WebUI shine. The CSS file is commented into sections that reference the grid containers they serve. The Tuner-Container CSS is the most complex out of all the sections. To best grasp CSS use start with reviewing the Button and Controls CSS sections. They serve the radio-controls, cmd-controls, and msg-control containers.
+While initial login screen directed to **HASviolet_LOGIN.htm**` uses minimal glitz with **HASviolet_LOGIN.css** once logged into **HASviolet_INDEX.html** the corresponding **HASviolet_INDEX.css** makes the WebUI shine. The CSS file is commented into sections that reference the grid containers they serve. The Tuner-Container CSS is the most complex out of all the sections. To best grasp CSS use start with reviewing the Button and Controls CSS sections. They serve the radio-controls, cmd-controls, and msg-control containers.
 
-Once logged in, Javascript code `HASviolet_INDEX.js`is loaded and run by the browser. To see it in action on the browser, after loading the web page (in Chrome) right click on empty page space and select **Inspect** then click on the **Console tab** The code generates alot of console.log info here.
+Once logged in, Javascript code **HASviolet_INDEX.js**is loaded and run by the browser. To see it in action on the browser, after loading the web page (in Chrome) right click on empty page space and select **Inspect** then click on the **Console tab** The code generates alot of console.log info here.
 
 An annoying thing all browsers do is look for a **favicon.ico** file. The file is a small image icon  that some sites host and is displayed in your browser tab with  the title of the web page. I created one cause I go tired of seeing an error in the Browser inspect console while I was building the app.  If you want to create your own FAVICON.ICO, easiest way is from the following website that generates them.
 
