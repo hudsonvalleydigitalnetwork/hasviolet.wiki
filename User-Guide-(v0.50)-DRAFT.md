@@ -12,12 +12,14 @@ cd hasviolet
 
 # Setup
 
-* Once installed configure
+* Once installed run the configuration tool
 
 ```
 ./HASviolet config
 ```
-* you will get the following screen
+* In the screen that follows you will need to assign the node a name and a SSID. This naming
+convention follows the model used in Packet Radio for AX.25 (and APRS) communications. The name
+can be seven characters while the SSID should be a number from 0 to 99.
 ```
       -===- HASviolet Config Tool -===- 
  
@@ -47,7 +49,7 @@ cd hasviolet
 Select menu item: 
 ```
 
-* Options 1 and 2 change the nodename/callsign and SSID respectively
+* Select Options 1 to change the name, then Option 2 to changed the SSID
 * Select 51 to save then 0 to exit
 
 # Quick Start
