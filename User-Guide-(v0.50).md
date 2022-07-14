@@ -77,7 +77,7 @@ Basic functions are supported by the `./HASviolet` script with arguments supplie
 
 # Web UI (Experimental)
 
-![hasviolet_ui.png](docs/hasviolet_ui.png)
+![hasviolet_ui.png](https://github.com/hudsonvalleydigitalnetwork/hasviolet/blob/master/docs/hasviolet_ui.png)
 
 ## Overview
 A WebUI is available. To install it run **HASViolet websox install**. A web SSL daemon listening on port 8000 is installed under systemd. **HASviolet websox stop**, **HASviolet websox start**, **HASviolet websox remove** can be used to stop/start/remove the server respectively.
