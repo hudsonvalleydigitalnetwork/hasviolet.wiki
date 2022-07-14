@@ -1,5 +1,5 @@
 
-#(Pre-Release)
+# Pre-Release
 
 # Install
 
