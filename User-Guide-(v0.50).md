@@ -114,6 +114,6 @@ While initial login screen directed to `HASviolet_LOGIN.html` uses minimal glitz
 
 Once logged in, Javascript code `HASviolet_INDEX.js`is loaded and run by the browser. To see it in action on the browser, after loading the web page (in Chrome) right click on empty page space and select **Inspect** then click on the **Console tab** The code generates alot of console.log info here.
 
-An annoying thing all browsers do is look for a **FAVICON.ICO** file. The file is a small image icon  that some sites host and is displayed in your browser tab with  the title of the web page. I created one cause I go tired of seeing an error in the Browser inspect console while I was building the app.  If you want to create your own FAVICON.ICO, easiest way is from the following website that generates them.
+An annoying thing all browsers do is look for a **favicon.ico** file. The file is a small image icon  that some sites host and is displayed in your browser tab with  the title of the web page. I created one cause I go tired of seeing an error in the Browser inspect console while I was building the app.  If you want to create your own FAVICON.ICO, easiest way is from the following website that generates them.
 
  https://www.favicon.cc/
