@@ -150,3 +150,7 @@ This message is used to provide position updates, such as GPS locations of any s
 ** 0x50 - HTTP
 
 ** 0x71 - Ident
+
+# Tools
+
+Experimental implementations of XARPS using python can be found in the [development directory](https://github.com/hudsonvalleydigitalnetwork/hasviolet/tree/master/development/XARPS).
