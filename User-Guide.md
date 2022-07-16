@@ -77,22 +77,18 @@ Basic functions are supported by the `./HASviolet` script with arguments supplie
 ## Background
 
 When HASviolet was conceived, we chose simple chat exchange as an initial use case and leveraging [APRS message structures](http://www.aprs.org/doc/APRS101.PDF). We figured this would be a good starting point for easy reference in developing future use cases. An example of this in the
-LoRa payload woold like 
+LoRa payload would look like:
 
 ```
 VIOLET-15>NE2Z-90 | hey now
 ```
 Where `VIOLET-15` is the source node, `NE2Z-90` is the destination node together forming the header, the vertical bar as demarc to the message.
-
-## Sample Message Exchange
+An attempt has been made to expand into an experimental specification called XARPS. More on that in its own (section)[https://github.com/hudsonvalleydigitalnetwork/hasviolet/wiki/XARPS].
 
 ## Use Cases
 
-## Sensors
 
-# Development
-
-## Web UI (Experimental)
+## Web UI (Beta)
 
 ![hasviolet_ui.png](https://github.com/hudsonvalleydigitalnetwork/hasviolet/blob/master/docs/hasviolet_ui.png)
 
