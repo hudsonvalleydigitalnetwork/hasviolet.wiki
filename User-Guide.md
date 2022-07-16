@@ -88,11 +88,11 @@ An attempt has been made to expand into an experimental specification called XAR
 ## Use Cases
 
 
-## Web UI (Beta)
+# Web UI (Beta)
 
 ![hasviolet_ui.png](https://github.com/hudsonvalleydigitalnetwork/hasviolet/blob/master/docs/hasviolet_ui.png)
 
-### Overview
+## Overview
 A WebUI is available. To install it run **HASViolet websox install**. A web SSL daemon listening on port 8000 is installed under systemd. **HASviolet websox stop**, **HASviolet websox start**, **HASviolet websox remove** can be used to stop/start/remove the server respectively.
 
 When a new client connects the following occur in order;
@@ -102,7 +102,7 @@ When a new client connects the following occur in order;
 - After the page is made pretty, **HASviolet_INDEX.html** tells the browser to load javascript from **HASviolet.js** 
 - Javascript instructs the client to the server and load **HASviolet.json**
 
-### Server flow
+## Server flow
 
 The server runs two async processes;
 
@@ -111,17 +111,17 @@ The server runs two async processes;
 
 When HASviolet sees a LoRa packet, it captures the message and sends a WebSocket client broadcast. When a TX request comes from the browser (client) via WebSockets, **HASit.transmit** function is called, transmits the LoRa packet and then trips a conditional inner-loop to restart recieving. We also use this trick if we want to change channels from the client which includes frequency, spreadfactor, coding, and bandwidth.
 
-### Functions
+## Functions
 
-### SSL Certificate and Key
+## SSL Certificate and Key
 The framework uses SSLv3/TLS only. A untrusted self-signed certificate and server key are provided **HASviolet.crt** and **HASviolet.key**, respectively. But it is HIGHLY RECOMMENDED these be replaced with your own trusted credentials. Know until you have done that you will see (harmless) iostream errors from the websocket server like the following.
 
 `[SSL: SSLV3_ALERT_CERTIFICATE_UNKNOWN] sslv3 alert certificate unknown (_ssl.c:852)`
 
-#### User Authentication
+### User Authentication
 **HASviolet.pwf** is a password file that stores ID and password pairs. An account management program is included called **HASviolet_account.py** to generate your own ID and password pairs into the password file. Passwords are stored as hashes to protect them. The password file is pre-populated with three ID:Password pairs provided as examples only and should be immediately replaced using the account program.
 
-### Front-end
+## Front-end
 
 While initial login screen directed to **HASviolet_LOGIN.htm**` uses minimal glitz with **HASviolet_LOGIN.css** once logged into **HASviolet_INDEX.html** the corresponding **HASviolet_INDEX.css** makes the WebUI shine. The CSS file is commented into sections that reference the grid containers they serve. The Tuner-Container CSS is the most complex out of all the sections. To best grasp CSS use start with reviewing the Button and Controls CSS sections. They serve the radio-controls, cmd-controls, and msg-control containers.
 
