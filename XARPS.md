@@ -32,7 +32,7 @@ Interconnection model (OSI model), XARPS is an application layer protocol with l
 for use by RF systems providing application level connectivity to other networked systems. 
 ASCII (UTF-8) is used throughout the specification
 
-## Payload Fields
+## Fields
 
 | Src | Dest | Options | Type |   Data  | 
 | ----| ---- | ------  | ---- | ------- |
