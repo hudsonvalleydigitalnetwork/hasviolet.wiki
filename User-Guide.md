@@ -87,3 +87,4 @@ An attempt has been made to expand into an experimental specification called XAR
 
 ## Use Cases
 
+The [apps directory](https://github.com/hudsonvalleydigitalnetwork/hasviolet/tree/master/apps/sensors) includes python code for use with various sensors.
