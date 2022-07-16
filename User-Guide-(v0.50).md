@@ -74,6 +74,13 @@ Basic functions are supported by the `./HASviolet` script with arguments supplie
 
 ./HASviolet CHAT           Start interactive chat program
 ```
+# Usage
+
+## Conventions
+
+## Sample Message Exchange
+
+# Use Cases with Sensors
 
 # Web UI (Experimental)
 
