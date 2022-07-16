@@ -61,7 +61,7 @@ All commands are run from the `hasviolet` directory and need to be prefaced with
 Basic functions are supported by the `./HASviolet` script with arguments supplied
 
 ```
-./HASviolet RX             - Receive
+./HASviolet RX             Receive mode
 ./HASviolet TX <DEST> <MESSAGE>
                            Where <DEST> is some nodename  (ie NE2Z-15)
                            Where <MESSAGE> is your message within double qoutes  (ie "Hey now")
