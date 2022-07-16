@@ -74,7 +74,15 @@ Basic functions are supported by the `./HASviolet` script with arguments supplie
 ```
 # Usage
 
-## Conventions
+## Background
+
+When HASviolet was conceived, we chose simple chat exchange as an initial use case and leveraging [APRS message structures](http://www.aprs.org/doc/APRS101.PDF). We figured this would be a good starting point for easy reference in developing future use cases. An example of this in the
+LoRa payload woold like 
+
+```
+VIOLET-15>NE2Z-90 | hey now
+```
+Where `VIOLET-15` is the source node, `NE2Z-90` is the destination node together forming the header, the vertical bar as demarc to the message.
 
 ## Sample Message Exchange
 
