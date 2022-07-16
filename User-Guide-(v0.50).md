@@ -70,7 +70,7 @@ Basic functions are supported by the `./HASviolet` script with arguments supplie
                            Where <MESSAGE> is your message within double qoutes  (ie "Hey now")
                            Beacons <MESSAGE> for eternity every 5 seconds
 
-./HASviolet BEACON         Send canned beacon message/destination as set via HASviolet config for eternity every 5 seconds
+./HASviolet BEACON         Send canned beacon message set via HASviolet config to BEACON-99 for eternity every 5 seconds
 
 ./HASviolet CHAT           Start interactive chat program
 ```
