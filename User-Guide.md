@@ -78,7 +78,7 @@ Basic functions are supported by the `./HASviolet` script with arguments supplie
 
 ## Sample Message Exchange
 
-# Use Cases
+## Use Cases
 
 ## Sensors
 
