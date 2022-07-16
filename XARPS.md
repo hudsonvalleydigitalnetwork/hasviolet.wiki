@@ -18,14 +18,14 @@ These include:
     Messaging
     Bulletin boards
 
-Operating Theory
+# Operating Theory
 
 XARPS is physical and data-link neutral focusing only on payload standards that include support of source/destination. While initially focused on single (broadcast) domain use, XARPS can be expanded to interact with other domains via XARPS aware gateways.
 XARPS Gateways
 
 XARPS Gateways will be bastion hosts that are multi-protocol capable.
 
-# XARPS Payload Specification
+# Specification
 
 XARPS stands for eXtensible Amateur Radio Payload Specification. Referencing the Open Systems
 Interconnection model (OSI model), XARPS is an application layer protocol with link-level awareness
