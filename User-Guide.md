@@ -124,7 +124,7 @@ We can change the “duck behavior” within HASduck config which writes to a JS
 
 NOTE: Triggers remain under development as of this release and will be made available as plug-ins. For now trigger needs to remain none as type and 0 for value. Only one group of commands is supported.
 
-## Usage
+### Usage
 
 The left button (B1) is used to cycle through menu selections and the middle button (B2) is used to make your
 selection. The right button (B3) is a hard reset to get you out of any option selected. After boot up, the OLED
@@ -136,7 +136,7 @@ DUCKHUNT
 OPTIONS
 ```
 
-### Transmit
+#### Transmit
 HASduck provides the ability to send out short canned messages when it is not setup as a Duck using the
 DUCKHUNT menu. It will transmit the canned message in the following format;
 
@@ -150,7 +150,7 @@ Where as N0CALL-99 is the call/handle you configured with HASviolet_config.py, B
 * **TX BEACON** where <msg> is beacon as configured in HASviolet_config.py
 * **RETURN** to previous menu
 
-### Receive
+#### Receive
 
 HASduck provides the ability to recieve when it is not setup as a Duck using the DUCKHUNT menu. In this
 menu you have the following options
@@ -160,7 +160,7 @@ menu you have the following options
 * **RX ME** to listen to all signals with your call/handle as destination on the channel
 * **RETURN** to previous menu
 
-### Duckhunt
+#### Duckhunt
 
 HASduck provides the ability to recieve when it is not setup as a Duck using the DUCKHUNT menu. In this
 menu you have the following options
@@ -169,7 +169,7 @@ menu you have the following options
 * **RUN DUCK** starts HASduck in DUCKHUNT mode. Let the games begin!
 * **RETURN** to previous menu
 
-### Options
+#### Options
 In this menu you have the following options
 
 * **ABOUT DUCK** to show current HASduck version
